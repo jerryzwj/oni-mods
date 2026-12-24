@@ -1,0 +1,3 @@
+title: "挖掘零损耗 No Dig Mass Loss"
+description: "挖掘方块掉落的资源不再损失质量：原版挖掉一格只掉 50%，现在掉落等于方块原本的质量。"
+staticID: "jerryzwj.DigNoLoss"

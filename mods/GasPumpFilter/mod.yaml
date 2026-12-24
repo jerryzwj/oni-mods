@@ -1,0 +1,3 @@
+title: "气泵筛选 Gas Pump Filter"
+description: "给气体泵加一个元素勾选表：只勾选想吸的气体，气泵就只吸这些气体，其余气体一律不吸；被筛掉不吸气时也不耗电（0W）。"
+staticID: "jerryzwj.GasPumpFilter"

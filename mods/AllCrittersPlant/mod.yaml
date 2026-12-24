@@ -1,0 +1,3 @@
+title: "全员种植 All Critters Plant"
+description: "让所有小动物都学会树鼠的种植技能：会把地上的种子种到地面、砖块或花盆里，长出野生植物。每只动物每 60 秒检查一次；种子落地后需静置 30 秒才会被种（v7）。"
+staticID: "jerryzwj.AllCrittersPlant"

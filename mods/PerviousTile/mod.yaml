@@ -1,0 +1,3 @@
+title: "通透砖 Pervious Tile"
+description: "新增一块气、液都能穿过的砖，透光且提供 +15 装饰度（4 格范围），开局即可建造。"
+staticID: "jerryzwj.PerviousTile"

@@ -1,0 +1,3 @@
+title: "筛选气泵 Filtered Gas Pump"
+description: "新增一台独立建筑「筛选气泵」：周围混着别的气体也照常工作——把吸入口对准你勾选的那种气体，只抽它，其余气体原地不动；没有勾选气体时停机不耗电。原版气体泵不受任何影响。"
+staticID: "jerryzwj.FilteredGasPump"

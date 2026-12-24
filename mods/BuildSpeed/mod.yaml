@@ -1,0 +1,3 @@
+title: 快速建造
+description: 建造速度快 10 倍：所有建筑的建造工时（BuildingDef.ConstructionTime）统一除以 10，敲两下就盖好。只缩短敲打时间，材料搬运与小人建造技能加成不变，拆除、操作类工作不受影响。
+staticID: jerryzwj.BuildSpeed

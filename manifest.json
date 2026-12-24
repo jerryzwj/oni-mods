@@ -1,0 +1,320 @@
+{
+  "repo": "jerryzwj/oni-mods",
+  "branch": "main",
+  "gameBuild": "U60-766087",
+  "updated": "2026-12-24",
+  "mods": [
+    {
+      "id": "RadiationTile",
+      "title": "辐射砖",
+      "version": "1.3.1",
+      "desc": "水池壁实心砖，岩石/金属矿/精炼金属/玻璃任选一种建造，导热随材料；持续释放辐射杀灭水中病菌",
+      "optional": false,
+      "files": [
+        {
+          "name": "mod_info.yaml",
+          "size": 82,
+          "sha256": "e5bf17daba8b0c105716e89b9a3c82547fc59b052c4c2efd3efe1d5d2dd64d22"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 380,
+          "sha256": "7b2408a6e7d6a3d9fa2153deb2f29c5df8b4347412c418374f27f20fefccb0a4"
+        },
+        {
+          "name": "RadiationTile.dll",
+          "size": 12288,
+          "sha256": "a5610e174f8dc8c537ce98d61a2a7b13bcb34f6315a86695a1baad2abea1df91"
+        }
+      ]
+    },
+    {
+      "id": "FilteredGasPump",
+      "title": "筛选气泵",
+      "version": "6",
+      "desc": "混气环境下只抽勾选气体，取样格自动对准目标气体；无目标时停机不耗电",
+      "optional": false,
+      "files": [
+        {
+          "name": "FilteredGasPump.dll",
+          "size": 12288,
+          "sha256": "b749fbbd890e0e38499ce45b592292f511e483843cb470a303103ce49df25adc"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 76,
+          "sha256": "e922af088d89ff9ed45fe45609004de60c437efe98be77536ca7900c6103d7cf"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 341,
+          "sha256": "fcbf46a86d540155dbb7d1c48ef8d845890f2bc0ce0275a2bfdff48c16e65570"
+        }
+      ]
+    },
+    {
+      "id": "AirlockDoor",
+      "title": "气密保温门",
+      "version": "1",
+      "desc": "开门关门都隔绝气体与液体，并且隔热",
+      "optional": false,
+      "files": [
+        {
+          "name": "AirlockDoor.dll",
+          "size": 10240,
+          "sha256": "b1666e257823f6f99fc0a0a9d7355091efd2cbf2e852ff015b122f021855518f"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 78,
+          "sha256": "5b3be0015d3b882cc20166b3616a25ccab4df58c795223292c2a39825c68b7a1"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 222,
+          "sha256": "ee5c1447f8c353e027fdd640de13a38700959e892e685e722007936489f31b96"
+        }
+      ]
+    },
+    {
+      "id": "DigNoLoss",
+      "title": "挖掘零损耗",
+      "version": "1",
+      "desc": "挖掘掉落物质量不再打五折，挖多少掉多少",
+      "optional": false,
+      "files": [
+        {
+          "name": "DigNoLoss.dll",
+          "size": 4096,
+          "sha256": "9e2c6089f4c06596ec38e22b825fb548b4437cd3e963a0f0e65f738492601f79"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 78,
+          "sha256": "5b3be0015d3b882cc20166b3616a25ccab4df58c795223292c2a39825c68b7a1"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 211,
+          "sha256": "21c1e89cf22656b817b80eb70a40864752fe843dc143f154b24116d50f2cf6e2"
+        }
+      ]
+    },
+    {
+      "id": "AllCrittersPlant",
+      "title": "全员种植",
+      "version": "1.6.0",
+      "desc": "所有小动物都会搬运种子并种植，60 秒轮询、种子落地静置 30 秒，可在砖块上种植",
+      "optional": false,
+      "files": [
+        {
+          "name": "AllCrittersPlant.dll",
+          "size": 12288,
+          "sha256": "c4327cc0cfaee37d40e85c842f257c2c8fa47da20c8b77640ea5b3a7c0fe668a"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 83,
+          "sha256": "da62b5798c867c7fbde6e3a507c1ceff0171175f44543f471418334720044286"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 316,
+          "sha256": "e4b3e73cb7b416728a033cbedd0db6f2fb793ef3d59d14ad7d838187a245fb7a"
+        }
+      ]
+    },
+    {
+      "id": "AutoHarvestDrop",
+      "title": "成熟自动掉果",
+      "version": "1.0.0",
+      "desc": "植物成熟后自动掉落收获物，无需复制人跑腿",
+      "optional": false,
+      "files": [
+        {
+          "name": "AutoHarvestDrop.dll",
+          "size": 4608,
+          "sha256": "7fcdf1f10ef581c759dbc04851cd7e8296a2dc206010f62710aa894d6d5774fb"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 83,
+          "sha256": "cde0808d5130000a212fc65e9430a8b25e57bb7e12910298a382c3c26e0f469f"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 357,
+          "sha256": "b3b4cecefc8c32eae10a1450155294deb4d83c1042d353b5aeb97afd2a511aa4"
+        }
+      ]
+    },
+    {
+      "id": "WildPlantGrowth3x",
+      "title": "野生植物快速生长",
+      "version": "1.0.0",
+      "desc": "野生植物生长速度提升",
+      "optional": false,
+      "files": [
+        {
+          "name": "mod_info.yaml",
+          "size": 83,
+          "sha256": "cde0808d5130000a212fc65e9430a8b25e57bb7e12910298a382c3c26e0f469f"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 369,
+          "sha256": "121ed51486f7ac8c0244ac552b93d9b46e6db2dde172ce0a63204f4c8b98040f"
+        },
+        {
+          "name": "WildPlantGrowth3x.dll",
+          "size": 3584,
+          "sha256": "a6c08949cd311b5019c8013f0cc372fb4e059707ce238c647951c7672b2f6a42"
+        }
+      ]
+    },
+    {
+      "id": "SuperBattery",
+      "title": "超级电池",
+      "version": "1",
+      "desc": "电池容量大幅提升且几乎不漏电",
+      "optional": false,
+      "files": [
+        {
+          "name": "mod_info.yaml",
+          "size": 77,
+          "sha256": "77e9476756e5e2961a4a64504cb0c88a9bd403388341ff5ec51e7dc2b96c2110"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 211,
+          "sha256": "f6cd09de6d17cbaecb3672b413085ce59fe289c127641538ebba1e265a43d13d"
+        },
+        {
+          "name": "SuperBattery.dll",
+          "size": 6144,
+          "sha256": "04986275aca03d0a5226cb2cf9d5a7c14ec3cce5ec86b7741b714f0b87a0998e"
+        }
+      ]
+    },
+    {
+      "id": "Wire1000x",
+      "title": "电线千倍耐压",
+      "version": "1.0.0",
+      "desc": "电线负载上限提升千倍，不再烧线",
+      "optional": false,
+      "files": [
+        {
+          "name": "mod_info.yaml",
+          "size": 82,
+          "sha256": "2c3beaa8b64d5415382cc10297a7e261b9412a683d2941f52f1e61e46aaa5c65"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 322,
+          "sha256": "f0d34704b53056b76fd8d7660c7083ccc2e824b5aebe9d622574c6aec6017d15"
+        },
+        {
+          "name": "Wire1000x.dll",
+          "size": 3584,
+          "sha256": "d69a424b6e7df2cfe0071f7f94921f4c3751ff81ea5e00798f037e5328d679ad"
+        }
+      ]
+    },
+    {
+      "id": "BuildSpeed",
+      "title": "快速建造",
+      "version": "1.0.0",
+      "desc": "建造工时大幅缩短",
+      "optional": false,
+      "files": [
+        {
+          "name": "BuildSpeed.dll",
+          "size": 3584,
+          "sha256": "b961865ee24aff5e6fe6ff59108e3ae1847697f8011894be3688391e4904aac7"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 82,
+          "sha256": "2c3beaa8b64d5415382cc10297a7e261b9412a683d2941f52f1e61e46aaa5c65"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 299,
+          "sha256": "282dc7fd10210e75ce9b838bd68e40af02115531a8d97bd2ff5d2a0571bc60ad"
+        }
+      ]
+    },
+    {
+      "id": "DigSpeed",
+      "title": "快速挖掘",
+      "version": "1.0.0",
+      "desc": "挖掘工时大幅缩短",
+      "optional": false,
+      "files": [
+        {
+          "name": "DigSpeed.dll",
+          "size": 4096,
+          "sha256": "b582b422701b7910cdceee84af15ca275e7a7a47cd740621546361023e79de53"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 82,
+          "sha256": "2c3beaa8b64d5415382cc10297a7e261b9412a683d2941f52f1e61e46aaa5c65"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 299,
+          "sha256": "7cf03d5128ca11b2007825bd55ef8c0500eae412ea217b99594ac76e176fa158"
+        }
+      ]
+    },
+    {
+      "id": "PerviousTile",
+      "title": "通透砖",
+      "version": "1",
+      "desc": "可通行/透气的砖块",
+      "optional": false,
+      "files": [
+        {
+          "name": "mod_info.yaml",
+          "size": 77,
+          "sha256": "77e9476756e5e2961a4a64504cb0c88a9bd403388341ff5ec51e7dc2b96c2110"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 195,
+          "sha256": "e0be57cf637e8dcfa1aec9289c418df67fb721a9d043f83c5778162f1bd51cb7"
+        },
+        {
+          "name": "PerviousTile.dll",
+          "size": 7680,
+          "sha256": "c22811faa45649fb83cdf57bfd0ced535a8f615482d918de7a79149ddb0a391e"
+        }
+      ]
+    },
+    {
+      "id": "GasPumpFilter",
+      "title": "原版气泵筛选(备选)",
+      "version": "2",
+      "desc": "直接给原版气体泵加筛选，与「筛选气泵」二选一，默认不安装",
+      "optional": true,
+      "files": [
+        {
+          "name": "GasPumpFilter.dll",
+          "size": 7168,
+          "sha256": "a7e286880e736cc8709cdf1b2272070bd02be0b7feaf9bbae0b0f47013073c43"
+        },
+        {
+          "name": "mod_info.yaml",
+          "size": 76,
+          "sha256": "7f0a029ac833ed94fcddc07aef607c11531700b0e20bfb69c74d18a8b7130c86"
+        },
+        {
+          "name": "mod.yaml",
+          "size": 255,
+          "sha256": "c560db7c7e4dcda1b1999ea40eef41768e111c0b16d371c0c8afa16c5d42afdf"
+        }
+      ]
+    }
+  ]
+}
