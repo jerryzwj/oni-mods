@@ -10,10 +10,16 @@
 
 ## 一键安装
 
-打开 **PowerShell**，粘贴这一行：
+打开 **PowerShell**，粘贴这一行（下载后执行，最稳，Win10/11 自带的 PowerShell 5.1 和新版 7 都能跑）：
 
 ```powershell
-irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile "$env:TEMP\oni-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\oni-install.ps1"
+```
+
+或者纯管道版（注意末尾要去掉 BOM，否则会报 `Unexpected attribute 'CmdletBinding'`）：
+
+```powershell
+iex ((irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1) -replace '^\uFEFF','')
 ```
 
 脚本会自动搜索 `Klei\OxygenNotIncluded\mods\Local`、下载全部默认 mod、逐个做 SHA256 校验、覆盖安装并回读核验。

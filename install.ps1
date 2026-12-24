@@ -3,7 +3,10 @@
     仓库: https://github.com/jerryzwj/oni-mods
 
     最简用法（在 PowerShell 里粘贴一行，全部默认 mod 装到自动找到的目录）:
-        irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 | iex
+        irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile "$env:TEMP\oni-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\oni-install.ps1"
+
+    纯管道版（本文件带 UTF-8 BOM，直接 | iex 会报 Unexpected attribute 'CmdletBinding'，必须先去掉 BOM）:
+        iex ((irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1) -replace '^\uFEFF','')
 
     带参数用法（先下载再运行）:
         irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile "$env:TEMP\oni-install.ps1"
