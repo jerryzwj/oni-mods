@@ -13,8 +13,10 @@
 打开 **PowerShell**，粘贴这一行（下载后执行，最稳，Win10/11 自带的 PowerShell 5.1 和新版 7 都能跑）：
 
 ```powershell
-irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile "$env:TEMP\oni-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\oni-install.ps1"
+$f="$env:TEMP\oni-install.ps1"; foreach($i in 1..5){ try{ irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile $f -TimeoutSec 45; break }catch{ Start-Sleep 3 } }; powershell -ExecutionPolicy Bypass -File $f
 ```
+
+> 国内直连 `raw.githubusercontent.com` 经常前一两次超时，所以上面这行自带 5 次重试；脚本内部下载每个文件也各有 4 次重试＋退避。已在两台电脑（PowerShell 5.1 / 7）实测通过。
 
 或者纯管道版（注意末尾要去掉 BOM，否则会报 `Unexpected attribute 'CmdletBinding'`）：
 

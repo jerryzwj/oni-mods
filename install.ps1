@@ -2,8 +2,8 @@
     缺氧 Mod 一键安装脚本  /  Oxygen Not Included mod installer
     仓库: https://github.com/jerryzwj/oni-mods
 
-    最简用法（在 PowerShell 里粘贴一行，全部默认 mod 装到自动找到的目录）:
-        irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile "$env:TEMP\oni-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\oni-install.ps1"
+    最简用法（在 PowerShell 里粘贴一行，自带下载重试，全部默认 mod 装到自动找到的目录）:
+        $f="$env:TEMP\oni-install.ps1"; foreach($i in 1..5){ try{ irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1 -OutFile $f -TimeoutSec 45; break }catch{ Start-Sleep 3 } }; powershell -ExecutionPolicy Bypass -File $f
 
     纯管道版（本文件带 UTF-8 BOM，直接 | iex 会报 Unexpected attribute 'CmdletBinding'，必须先去掉 BOM）:
         iex ((irm https://raw.githubusercontent.com/jerryzwj/oni-mods/main/install.ps1) -replace '^\uFEFF','')
