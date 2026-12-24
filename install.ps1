@@ -47,9 +47,33 @@ function Write-Warn2($t){ Write-Host "  [!]    $t" -ForegroundColor Yellow }
 function Write-Err2($t) { Write-Host "  [FAIL] $t" -ForegroundColor Red }
 
 function Get-WebBytes([string]$url) {
-    $r = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 60
-    if ($r.Content -is [string]) { return [System.Text.Encoding]::UTF8.GetBytes($r.Content) }
-    return $r.Content
+    $last = $null
+    for ($i = 1; $i -le 4; $i++) {
+        try {
+            $r = Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 60
+            if ($r.Content -is [string]) { return [System.Text.Encoding]::UTF8.GetBytes($r.Content) }
+            return $r.Content
+        } catch {
+            $last = $_
+            if ($i -lt 4) { Start-Sleep -Seconds (2 * $i) }
+        }
+    }
+    throw $last.Exception
+}
+
+# raw.githubusercontent.com 经常首一两次超时，下载统一带重试
+function Save-WebFile([string]$url, [string]$dest) {
+    $last = $null
+    for ($i = 1; $i -le 4; $i++) {
+        try {
+            Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -TimeoutSec 120
+            return
+        } catch {
+            $last = $_
+            if ($i -lt 4) { Start-Sleep -Seconds (2 * $i) }
+        }
+    }
+    throw $last.Exception
 }
 
 function Get-Sha256([string]$file) {
@@ -168,7 +192,7 @@ foreach ($m in $selected) {
         $url  = "$RawBase/mods/$($m.id)/$($f.name)"
         $dest = Join-Path $stage $f.name
         try {
-            Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing -TimeoutSec 120
+            Save-WebFile $url $dest
         } catch {
             Write-Err2 "$($m.id)/$($f.name) 下载失败：$($_.Exception.Message)"
             $bad = $true; break
